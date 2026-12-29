@@ -469,8 +469,10 @@
     
     <button class="tb-btn" id="settingsBtn">⚙️ 보기 설정</button>
     <a class="tb-btn" href="consistency.html">🎭 캐릭터·배경</a>
-    <a class="tb-btn" href="https://kingspledu.github.io/ninjas-and-samurai-reader/" target="_blank">📚 Fact Tracker ↗</a>
     <a class="tb-btn" href="hub.html">📦 제작 허브</a>
+    <a class="tb-btn" href="https://kingspledu.github.io/mth04-pirates-cinema-v2/">🏴‍☠️ 4권</a>
+    <a class="tb-btn" href="https://kingspledu.github.io/mth03-mummies-cinema-v2/">🏺 3권</a>
+    <a class="tb-btn" href="https://kingspledu.github.io/mth02-knight-cinema-v2/">🛡️ 2권</a>
   </div>
 </header>
 
@@ -496,7 +498,7 @@
 <!-- TOC Modal -->
 <div class="modal-backdrop" id="tocModal">
   <div class="modal-box">
-    <div class="modal-head"><h3>📑 목차 (전권 10장 930문장 · 1문장 1삽화 초역동 시네마틱 재제작 (Fact Tracker 연계))</h3><button class="tb-btn" onclick="closeModals()">✕</button></div>
+    <div class="modal-head"><h3>📑 목차 (전권 10장 904문장 · v2.0 Beat-Pure 16화각 시네마 에디션)</h3><button class="tb-btn" onclick="closeModals()">✕</button></div>
     <div id="tocList"></div>
   </div>
 </div>
@@ -562,15 +564,15 @@ const VOCAB = window.VOCAB_DICT || {};
 const MANIFEST = window.ILLUSTRATIONS_MANIFEST || {};
 
 let state = {
-  mode: localStorage.getItem('nn_mode') || 'landscape',
-  sceneIdx: parseInt(localStorage.getItem('nn_scene') || '0', 10),
-  pageNum: parseInt(localStorage.getItem('nn_page') || '1', 10),
+  mode: localStorage.getItem('nn2_mode') || 'landscape',
+  sceneIdx: parseInt(localStorage.getItem('nn2_scene') || '0', 10),
+  pageNum: parseInt(localStorage.getItem('nn2_page') || '1', 10),
   showArt: true,
   playing: false,
-  theme: localStorage.getItem('nn_reader_theme') || 'paper',
-  fontSize: parseInt(localStorage.getItem('nn_font_pt') || '20', 10),
-  lineHeight: parseFloat(localStorage.getItem('nn_lh') || '1.65'),
-  vocabScale: parseFloat(localStorage.getItem('nn_vscale') || '1.0'),
+  theme: localStorage.getItem('nn2_reader_theme') || 'paper',
+  fontSize: parseInt(localStorage.getItem('nn2_font_pt') || '20', 10),
+  lineHeight: parseFloat(localStorage.getItem('nn2_lh') || '1.65'),
+  vocabScale: parseFloat(localStorage.getItem('nn2_vscale') || '1.0'),
   zoom: 1,
   panX: 0,
   panY: 0,
@@ -603,7 +605,7 @@ function applySettings() {
   document.getElementById('vocabScaleVal').textContent = state.vocabScale.toFixed(1) + '×';
   document.getElementById('vocabScaleRange').value = state.vocabScale;
 }
-function setTheme(t) { state.theme = t; localStorage.setItem('nn_reader_theme', t); applySettings(); }
+function setTheme(t) { state.theme = t; localStorage.setItem('nn2_reader_theme', t); applySettings(); }
 applySettings();
 
 // Tokenize text into clickable words (preserving *italics*)
@@ -674,9 +676,9 @@ function updateZoomTransform() {
 }
 
 function render() {
-  localStorage.setItem('nn_mode', state.mode);
-  localStorage.setItem('nn_scene', String(state.sceneIdx));
-  localStorage.setItem('nn_page', String(state.pageNum));
+  localStorage.setItem('nn2_mode', state.mode);
+  localStorage.setItem('nn2_scene', String(state.sceneIdx));
+  localStorage.setItem('nn2_page', String(state.pageNum));
 
   document.querySelectorAll('.mode-btn').forEach(b => b.classList.toggle('active', b.dataset.mode === state.mode));
   const app = document.getElementById('app');
@@ -1047,17 +1049,17 @@ document.getElementById('searchInput').oninput = function() {
 document.getElementById('settingsBtn').onclick = () => document.getElementById('settingsModal').classList.add('open');
 document.getElementById('fontSizeRange').oninput = function() {
   state.fontSize = parseInt(this.value, 10);
-  localStorage.setItem('nn_font_pt', String(state.fontSize));
+  localStorage.setItem('nn2_font_pt', String(state.fontSize));
   applySettings();
 };
 document.getElementById('lineHeightRange').oninput = function() {
   state.lineHeight = parseFloat(this.value);
-  localStorage.setItem('nn_lh', String(state.lineHeight));
+  localStorage.setItem('nn2_lh', String(state.lineHeight));
   applySettings();
 };
 document.getElementById('vocabScaleRange').oninput = function() {
   state.vocabScale = parseFloat(this.value);
-  localStorage.setItem('nn_vscale', String(state.vocabScale));
+  localStorage.setItem('nn2_vscale', String(state.vocabScale));
   applySettings();
 };
 
