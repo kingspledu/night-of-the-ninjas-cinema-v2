@@ -100,6 +100,7 @@
     <nav class="nav-tabs">
       <button class="tab-btn active" data-view="characters">캐릭터 (11 · 신규 7 + FT연계 4)</button>
       <button class="tab-btn" data-view="lineups">키 비교 라인업 (1)</button>
+      <button class="tab-btn" data-view="items">아이템 · 소품 (2)</button>
       <button class="tab-btn" data-view="backgrounds">배경 4뷰 (10 · 신규 6 + FT연계 4)</button>
       <button class="tab-btn" data-view="history">역사 고증 규칙</button>
       <a class="util-btn" href="index.html">📖 읽기 웹사이트 ↗</a>
@@ -113,10 +114,11 @@
 <main>
   <section class="hero">
     <h1>Magic Tree House #5: <em>Night of the Ninjas</em> — Fact Tracker 연계 캐릭터·배경 일관성 바이블</h1>
-    <p>기존 검증 115쪽 원문 텍스트 추출 기반 전수 추출 기반 · 실사 35mm Kodak 필름 고정 · 소설 원문 10장 930문장 대조 · Fact Tracker: Ninjas and Samurai 세계관 100% 연계 (22종 통합 시트)</p>
+    <p>기존 검증 115쪽 원문 텍스트 추출 기반 전수 추출 기반 · 실사 35mm Kodak 필름 고정 · 소설 원문 10장 930문장 대조 · Fact Tracker: Ninjas and Samurai 세계관 100% 연계 (24종 통합 시트)</p>
     <div class="stats-row">
       <div class="stat-pill">등장인물 시트: <strong>11명 (소설 신규 7 + FT연계 4)</strong></div>
       <div class="stat-pill">키 비교 라인업: <strong>1종 (182cm → 122cm + Peanut)</strong></div>
+      <div class="stat-pill">핵심 아이템 · 소품 시트: <strong>2종 (도서·문스톤·수코·양말)</strong></div>
       <div class="stat-pill">핵심 배경 4뷰 시트: <strong>10곳 (소설 신규 6 + FT연계 4)</strong></div>
       <div class="stat-pill">역사 고증 QA: <strong>원문 100% 복장 대조(애니 캥거루 포켓·끈 달린 후드, 잭 긴 바지·후드) · 4단계 복장 상태 연속성 · Fact Tracker 세계관 연계</strong></div>
     </div>
@@ -133,12 +135,16 @@
   <section id="view-lineups" class="hidden">
     <div class="lineup-card">
       <h2>Night of the Ninjas Cast 키 비교 라인업 (182cm → 122cm + Peanut, 좌→우 내림차순)</h2>
-      <img src="assets/lineups/nn_lineup_novel_cast.jpg" alt="Night of the Ninjas Cast Height Lineup" data-lightbox="assets/lineups/nn_lineup_novel_cast.jpg" data-caption="Night of the Ninjas Cast 키 비교 라인업 (182cm → 122cm + Peanut)" />
+      <img src="assets/lineups/nn_lineup_novel_cast.jpg?v=200" alt="Night of the Ninjas Cast Height Lineup" data-lightbox="assets/lineups/nn_lineup_novel_cast.jpg?v=200" data-caption="Night of the Ninjas Cast 키 비교 라인업 (182cm → 122cm + Peanut)" />
     </div>
     <div class="scale-chart">
       <h2 style="margin:0 0 8px;font-size:1.08rem;">등장인물 신장(cm) 비교 스케일표</h2>
       <div class="scale-bars" id="scaleBars"></div>
     </div>
+  </section>
+
+  <section id="view-items" class="hidden">
+    <div class="grid" id="itemGrid"></div>
   </section>
 
   <section id="view-backgrounds" class="hidden">
@@ -151,7 +157,7 @@
 
   <section id="view-history" class="hidden">
     <div class="rules-grid">
-      <div class="rule-card"><h3>1. 잭 &amp; 애니 소설 원문 100% 맞춤 복장</h3><p>기존 Fact Tracker의 얼굴·신장(130cm/122cm)은 그대로 계승하고, 원문 핵심 단서에 맞춰 잭은 네이비 풀오버 후드티·긴 카키 바지·탄색 배낭, 애니는 생쥐 Peanut이 들어가는 캥거루 포켓·끈 달린 세이지그린 후드티·청바지·흰 운동화/양말로 제작했습니다.</p></div>
+      <div class="rule-card"><h3>1. 잭 &amp; 애니 소설 원문 100% 맞춤 복장</h3><p>기존 Fact Tracker의 얼굴·신장(130cm/122cm)은 그대로 계승하고, 원문 핵심 단서에 맞춰 잭은 네이비 풀오버 후드티·긴 카키 바지·탄색 배낭, 애니는 생쥐 Peanut이 들어가는 캥거루 포켓·끈 달린 짙은 네이비 후드티·청바지·흰 운동화/양말로 제작했습니다.</p></div>
       <div class="rule-card"><h3>2. 4단계 복장 상태 연속성 자동 반영</h3><p>Ch.1~4 초(마른 상태·포켓 속 Peanut) → Ch.4 후~6(계곡 도하 후 젖은 운동화) → Ch.7(둘 다 후드 쓰고 끈 묶음) → Ch.8~10(잭 흠뻑 젖음·후드 벗음·Ch.10 애니 양말 침대)을 전 문장에 자동 연동했습니다.</p></div>
       <div class="rule-card"><h3>3. Fact Tracker: Ninjas and Samurai 세계관 연계</h3><p>사무라이 전사·다이묘·닌자 시노비·고대 일본 산촌·이가 닌자 마을 등 기존 Fact Tracker의 검수 완료 시트를 직접 연계해 소설과 논픽션이 하나의 실사 세계관으로 이어집니다.</p></div>
       <div class="rule-card"><h3>4. 초역동적 시네마틱 8종 화각 (중복 0%)</h3><p>익스트림 로우앵글·버즈아이 부감·더치 틸트·달빛 역광 실루엣·매크로 클로즈업 등 8종 영화적 화각을 연속 중복 0%로 배분해 밤산행과 추격전의 긴장감을 극대화했습니다.</p></div>
@@ -165,10 +171,11 @@
   <div class="lightbox-caption" id="lightboxCap"></div>
 </div>
 
-<script src="data/consistency_bundle.js?v=1"></script>
+<script src="data/consistency_bundle.js?v=200"></script>
 <script>
 const chars = window.CONSISTENCY_DATA.characters;
 const bgs = window.CONSISTENCY_DATA.backgrounds;
+const items = window.CONSISTENCY_DATA.items || [];
 let activeCharGroup = 'ALL';
 let activeBgEra = 'ALL';
 
@@ -188,7 +195,7 @@ document.querySelectorAll('.tab-btn').forEach(btn => {
     document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
     const view = btn.dataset.view;
-    ['characters', 'lineups', 'backgrounds', 'history'].forEach(v => {
+    ['characters', 'lineups', 'items', 'backgrounds', 'history'].forEach(v => {
       document.getElementById('view-' + v).classList.toggle('hidden', v !== view);
     });
   };
@@ -219,7 +226,7 @@ document.addEventListener('click', e => {
   if (lb) { openLightbox(lb.dataset.lightbox, lb.dataset.caption || ''); return; }
   const cp = e.target.closest('[data-copy-type]');
   if (cp) {
-    const item = cp.dataset.copyType === 'char' ? chars.find(x => x.id === cp.dataset.copyId) : bgs.find(x => x.id === cp.dataset.copyId);
+    const item = cp.dataset.copyType === 'char' ? chars.find(x => x.id === cp.dataset.copyId) : (cp.dataset.copyType === 'item' ? items.find(x => x.id === cp.dataset.copyId) : bgs.find(x => x.id === cp.dataset.copyId));
     if (item) copyText(item.prompt_token, cp);
   }
 });
@@ -247,7 +254,7 @@ function renderChars() {
     return (c.name + ' ' + c.era + ' ' + c.historical_notes + ' ' + c.prompt_token).toLowerCase().includes(q);
   });
   document.getElementById('charGrid').innerHTML = list.map(c => {
-    const imgPath = `assets/characters/${c.id}.jpg`;
+    const imgPath = `assets/characters/${c.id}.jpg?v=200`;
     const cap = `${c.name} (${c.height_cm}cm · ${c.era})`;
     return `
     <article class="card">
@@ -295,7 +302,8 @@ bgEras.forEach(cat => {
     activeBgEra = cat;
     bfEl.querySelectorAll('.filter-chip').forEach(x => x.classList.remove('active'));
     b.classList.add('active');
-    renderBgs();
+    renderItems();
+renderBgs();
   };
   bfEl.appendChild(b);
 });
@@ -308,7 +316,7 @@ function renderBgs() {
     return (b.name + ' ' + b.era + ' ' + b.description + ' ' + b.prompt_token).toLowerCase().includes(q);
   });
   document.getElementById('bgGrid').innerHTML = list.map(b => {
-    const imgPath = `assets/backgrounds/${b.id}.jpg`;
+    const imgPath = `assets/backgrounds/${b.id}.jpg?v=200`;
     const cap = `${b.name} (${b.era})`;
     return `
     <article class="card">
@@ -329,6 +337,7 @@ function renderBgs() {
   }).join('');
 }
 document.getElementById('bgSearch').oninput = renderBgs;
+renderItems();
 renderBgs();
 </script>
 </body>
