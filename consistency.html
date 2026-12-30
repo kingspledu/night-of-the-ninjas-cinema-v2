@@ -135,7 +135,7 @@
   <section id="view-lineups" class="hidden">
     <div class="lineup-card">
       <h2>Night of the Ninjas Cast 키 비교 라인업 (182cm → 122cm + Peanut, 좌→우 내림차순)</h2>
-      <img src="assets/lineups/nn_lineup_novel_cast.jpg?v=200" alt="Night of the Ninjas Cast Height Lineup" data-lightbox="assets/lineups/nn_lineup_novel_cast.jpg?v=200" data-caption="Night of the Ninjas Cast 키 비교 라인업 (182cm → 122cm + Peanut)" />
+      <img src="assets/lineups/nn_lineup_novel_cast.jpg?v=210" alt="Night of the Ninjas Cast Height Lineup" data-lightbox="assets/lineups/nn_lineup_novel_cast.jpg?v=210" data-caption="Night of the Ninjas Cast 키 비교 라인업 (182cm → 122cm + Peanut)" />
     </div>
     <div class="scale-chart">
       <h2 style="margin:0 0 8px;font-size:1.08rem;">등장인물 신장(cm) 비교 스케일표</h2>
@@ -171,7 +171,7 @@
   <div class="lightbox-caption" id="lightboxCap"></div>
 </div>
 
-<script src="data/consistency_bundle.js?v=200"></script>
+<script src="data/consistency_bundle.js?v=210"></script>
 <script>
 const chars = window.CONSISTENCY_DATA.characters;
 const bgs = window.CONSISTENCY_DATA.backgrounds;
@@ -254,7 +254,7 @@ function renderChars() {
     return (c.name + ' ' + c.era + ' ' + c.historical_notes + ' ' + c.prompt_token).toLowerCase().includes(q);
   });
   document.getElementById('charGrid').innerHTML = list.map(c => {
-    const imgPath = `assets/characters/${c.id}.jpg?v=200`;
+    const imgPath = `assets/characters/${c.id}.jpg?v=210`;
     const cap = `${c.name} (${c.height_cm}cm · ${c.era})`;
     return `
     <article class="card">
@@ -316,7 +316,7 @@ function renderBgs() {
     return (b.name + ' ' + b.era + ' ' + b.description + ' ' + b.prompt_token).toLowerCase().includes(q);
   });
   document.getElementById('bgGrid').innerHTML = list.map(b => {
-    const imgPath = `assets/backgrounds/${b.id}.jpg?v=200`;
+    const imgPath = `assets/backgrounds/${b.id}.jpg?v=210`;
     const cap = `${b.name} (${b.era})`;
     return `
     <article class="card">
